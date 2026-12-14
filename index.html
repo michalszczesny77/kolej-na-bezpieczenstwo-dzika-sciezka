@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dzika Ścieżka</title>
+<style>
+  :root { --ink: #14161a; --muted: #5b616b; --red: #d7262e; --bg: #ffffff; --line: #e6e8eb; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink);
+         font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 520px; margin: 0 auto; padding: 40px 16px 32px; }
+  .tag { color: var(--red); font-weight: 700; font-size: 13px; letter-spacing: .08em; text-transform: uppercase; }
+  h1 { font-size: 34px; line-height: 1.1; margin: 8px 0 12px; }
+  p { color: var(--muted); font-size: 16px; line-height: 1.5; margin: 0 0 28px; }
+  a.card { display: block; text-decoration: none; color: inherit; border: 1px solid var(--line);
+           border-left: 4px solid var(--red); border-radius: 12px; padding: 18px 18px; margin-bottom: 14px; }
+  a.card:active { background: #f6f7f8; }
+  a.card b { display: block; font-size: 19px; margin-bottom: 4px; }
+  a.card span { color: var(--muted); font-size: 14px; }
+  footer { margin-top: 28px; font-size: 13px; color: var(--muted); line-height: 1.5; }
+  footer a { color: var(--muted); }
+</style>
+</head>
+<body>
+<main>
+  <div class="tag">Kolej na bezpieczeństwo · PKP PLK</div>
+  <h1>Dzika Ścieżka</h1>
+  <p>AI szuka dzikich przejść przez tory na zdjęciach lotniczych, ocenia ryzyko i dobiera najtańszy środek zaradczy.</p>
+  <a class="card" href="prezentacja.html"><b>Prezentacja</b><span>19 slajdów w wersji na telefon</span></a>
+  <a class="card" href="demo.html"><b>Demo</b><span>Mapa i rejestr dzikich przejść we Wrocławiu</span></a>
+  <footer>Maria Płatek, Michał Szczęsny · Politechnika Wrocławska<br>
+  Nagroda uznania w II edycji konkursu „Kolej na bezpieczeństwo”<br>
+  <a href="https://github.com/michalszczesny77/kolej-na-bezpieczenstwo-dzika-sciezka">Repozytorium na GitHubie</a></footer>
+</main>
+</body>
+</html>
